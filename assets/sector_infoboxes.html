@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Sectors Collaboration</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #0f172a;
+            margin-bottom: 50px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .sectors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .sector-box {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 6px solid;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sector-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .sector-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            opacity: 0.1;
+        }
+
+        .public {
+            border-top-color: #0ea5e9;
+        }
+
+        .public::before {
+            background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+        }
+
+        .private {
+            border-top-color: #0d9488;
+        }
+
+        .private::before {
+            background: linear-gradient(90deg, #0d9488, #2dd4bf);
+        }
+
+        .civil {
+            border-top-color: #6366f1;
+        }
+
+        .civil::before {
+            background: linear-gradient(90deg, #6366f1, #a5b4fc);
+        }
+
+        .sector-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .sector-icon {
+            font-size: 3rem;
+            margin-right: 15px;
+        }
+
+        .sector-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #1e293b;
+        }
+
+        .entities {
+            margin-bottom: 25px;
+        }
+
+        .entities-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #475569;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .entity-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .entity-tag {
+            background: #f8fafc;
+            border: 2px solid;
+            border-radius: 25px;
+            padding: 8px 16px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .public .entity-tag {
+            border-color: #bae6fd;
+            color: #0c4a6e;
+        }
+
+        .public .entity-tag:hover {
+            background: #bae6fd;
+        }
+
+        .private .entity-tag {
+            border-color: #a7f3d0;
+            color: #134e4a;
+        }
+
+        .private .entity-tag:hover {
+            background: #a7f3d0;
+        }
+
+        .civil .entity-tag {
+            border-color: #c7d2fe;
+            color: #312e81;
+        }
+
+        .civil .entity-tag:hover {
+            background: #c7d2fe;
+        }
+
+        .contributions {
+            background: #f8fafc;
+            border-radius: 15px;
+            padding: 20px;
+            border-left: 5px solid;
+        }
+
+        .public .contributions {
+            border-left-color: #0ea5e9;
+        }
+
+        .private .contributions {
+            border-left-color: #0d9488;
+        }
+
+        .civil .contributions {
+            border-left-color: #6366f1;
+        }
+
+        .contributions-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #1e293b;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contributions-title::before {
+            content: '💡';
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+
+        .contribution-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .contribution-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 1rem;
+            color: #475569;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .contribution-list li:last-child {
+            border-bottom: none;
+        }
+
+        .contribution-list li::before {
+            content: '▶';
+            position: absolute;
+            left: 0;
+            color: #94a3b8;
+            font-size: 0.8rem;
+        }
+
+        .collaboration-hub {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(15, 23, 42, 0.3);
+            margin-top: 40px;
+        }
+
+        .hub-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .hub-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .hub-description {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .sectors-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .sector-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">🤝 Multi-Sector Collaboration Framework</div>
+        
+        <div class="sectors-grid">
+            <!-- Public Sector -->
+            <div class="sector-box public">
+                <div class="sector-header">
+                    <div class="sector-icon">🏛️</div>
+                    <div class="sector-title">Public Sector</div>
+                </div>
+                
+                <div class="entities">
+                    <div class="entities-title">Key Players</div>
+                    <div class="entity-list">
+                        <span class="entity-tag">🏢 Governments</span>
+                        <span class="entity-tag">🌍 UN Agencies</span>
+                        <span class="entity-tag">📋 UNDP</span>
+                    </div>
+                </div>
+                
+                <div class="contributions">
+                    <div class="contributions-title">They Provide</div>
+                    <ul class="contribution-list">
+                        <li><strong>Policy Framework</strong> - Legal structure and governance</li>
+                        <li><strong>Scale & Reach</strong> - Broad implementation capacity</li>
+                        <li><strong>Legitimacy</strong> - Official authority and credibility</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Private Sector -->
+            <div class="sector-box private">
+                <div class="sector-header">
+                    <div class="sector-icon">🏢</div>
+                    <div class="sector-title">Private Sector</div>
+                </div>
+                
+                <div class="entities">
+                    <div class="entities-title">Key Players</div>
+                    <div class="entity-list">
+                        <span class="entity-tag">💻 Tech Companies</span>
+                        <span class="entity-tag">🏭 Businesses</span>
+                        <span class="entity-tag">🚀 Startups</span>
+                    </div>
+                </div>
+                
+                <div class="contributions">
+                    <div class="contributions-title">They Provide</div>
+                    <ul class="contribution-list">
+                        <li><strong>Resources & Funding</strong> - Financial investment and capital</li>
+                        <li><strong>Innovation</strong> - Cutting-edge solutions and technology</li>
+                        <li><strong>Technical Expertise</strong> - Specialized skills and knowledge</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Civil Society -->
+            <div class="sector-box civil">
+                <div class="sector-header">
+                    <div class="sector-icon">🤝</div>
+                    <div class="sector-title">Civil Society</div>
+                </div>
+                
+                <div class="entities">
+                    <div class="entities-title">Key Players</div>
+                    <div class="entity-list">
+                        <span class="entity-tag">🏥 NGOs</span>
+                        <span class="entity-tag">🏘️ Communities</span>
+                        <span class="entity-tag">🎓 Academia</span>
+                    </div>
+                </div>
+                
+                <div class="contributions">
+                    <div class="contributions-title">They Provide</div>
+                    <ul class="contribution-list">
+                        <li><strong>Grassroots Connection</strong> - Direct community engagement</li>
+                        <li><strong>Research & Knowledge</strong> - Evidence-based insights</li>
+                        <li><strong>Advocacy & Voice</strong> - Public awareness and representation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collaboration Hub -->
+        <div class="collaboration-hub">
+            <div class="hub-icon">🌐</div>
+            <div class="hub-title">Multi-Sector Partnership</div>
+            <div class="hub-description">
+                When these three sectors collaborate, they create synergistic solutions that leverage policy authority, innovative resources, and community-driven research to achieve sustainable, large-scale impact.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

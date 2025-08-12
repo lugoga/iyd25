@@ -1,0 +1,399 @@
+---
+title: "Youth Advancing Multilateral Cooperation through Technology and Partnership"
+author: "Masumbuko Semba"
+date: "August 12, 2025"
+format: 
+  revealjs:
+    show-notes: false
+    transition: slide
+    transition-speed: slow
+    theme: undp-theme.scss
+    slide-number: true
+    # chalkboard: true
+    logo: "UNDP-LOGO-01.png"
+    footer: "International Youth Day | UNDP | August 12, 2025"
+    confetti:
+      particleCount: 350
+      angle: 90
+      spread: 360
+      startVelocity: 25
+      gravity: 0.65
+      drift: 0
+      ticks: 400
+      colors: ["#0366fc", "#f54281", "#1fd14f"]
+      scalar: 0.7
+revealjs-plugins:
+  - confetti
+  - pointer
+
+embed-resources: false
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+
+
+
+## Welcome!
+
+**Event:** International Youth Day Webinar
+
+**Hosted by:** UNDP Student Ambassadors in Tanzania
+
+![](iyd25_theme2.png){.img-fluid .float-end .ms-4 .mb-4 width="100%" style="transform: rotate(-3deg);"}
+
+
+::: {.notes}
+Good morning/afternoon.
+
+A warm thank you to the UNDP Student Ambassadors in Tanzania for this distinguished honor. It is a privilege to be with you all today to celebrate International Youth Day.
+
+This day is not just a date on the calendar; it is a celebration of the energy, innovation, and potential of young people everywhere.
+
+Today, we will explore a topic that is critical for our shared future: how you, the youth, can advance multilateral cooperation using the powerful tools of technology and partnership.
+:::
+
+<!-- --- -->
+
+#  {background-iframe="assets/youth_day_cover.html"}
+
+## Our Roadmap for Today{background-image="IYD25-Toolkit-editable-for-Youth-Group.png" background-size="cover" background-opacity="0.2"}
+
+
+1.  **The 'Why':** The Urgency of Multilateral Cooperation
+2.  **The 'How':** Technology as a Catalyst for Change
+3.  **The 'Who':** The Power of Strategic Partnerships
+4.  **The 'You':** Your Role as the Driving Force
+5.  **The 'Now':** A Call to Action
+
+::: {.notes}
+Over the next 25 minutes or so, we will journey through these five key areas. We'll start by understanding why working together across borders is more important than ever. Then, we'll dive into the practical tools—technology and partnerships—that can make this cooperation a reality. Most importantly, we'll focus on the central role that you play in this global movement. We'll conclude with concrete steps you can take, starting today.
+:::
+
+---
+
+
+## A Quick Poll 
+
+::: {.columns}
+::: {.column width="60%"}
+**In ONE word, what does 'global partnership' mean to you?**
+
+![](menti.png){width="350"}
+:::
+
+::: {.column width="40%"}
+**Join the Poll!**
+
+1.  Go to **menti.com**
+2.  Use code **7397 5209**
+
+**Or scan the QR code:**
+![](mentimeter_qr_code.png){width="250"}
+:::
+:::
+
+##  {background-iframe="https://www.mentimeter.com/app/presentation/alicvrns86mhjp51zfh86hmy6sym3nnp/embed"}
+
+## {background-image="sdgs17s.jpg" background-size="cover" background-opacity="1" width="50%"}
+
+
+## The 'Why': A World of Shared Challenges{background-image="world_shared_vision.jpg" background-size="cover" background-opacity="0.2"}
+
+Our greatest challenges do not respect borders.
+
+. . .
+
+-   **Climate Change**
+-   **Global Health & Pandemics**
+-   **Economic Instability**
+-   **Peace and Security**
+
+::: {.notes}
+We live in an interconnected world. The air we breathe, the economy we participate in, and the peace we cherish are all part of a global system.
+
+Challenges like climate change, as we see with shifting weather patterns here in East Africa, or the recent global pandemic, have shown us that no single nation can solve these problems alone.
+
+This is where multilateral cooperation—countries working together—becomes essential. It's our only viable path forward.
+:::
+
+---
+
+## The 'How': Technology as a Catalyst {.scrollable}
+
+Technology is more than just an app or a gadget. It's a bridge.
+
+::: {.columns}
+::: {.column width="50%"}
+**It Connects Us**
+
+*   Social Media, Virtual Events, Global Classrooms
+
+**It Informs Us**
+
+*   Access to Information, Citizen Journalism, data for Development
+
+**It Empowers Us**
+
+*   Digital Advocacy, Crowdfunding, E-learning & Skills
+:::
+::: {.column width="50%"}
+![](world-ball-surrounded-by-people.jpg)
+:::
+:::
+
+::: {.notes}
+For your generation, technology is a native language. It has flattened the world, creating bridges where walls once stood.
+
+It connects you with peers in other countries to share ideas and build movements.
+
+It informs you, giving you access to knowledge and data that was once reserved for a select few. You can track global trends, learn new skills, and hold leaders accountable.
+
+And most powerfully, it empowers you. You can launch a petition, fund a community project, or learn a skill to address a local problem with global implications. Technology democratizes influence.
+:::
+
+<!-- --- -->
+
+<!-- ## Example: Tech for Climate Action
+
+**Project:** A youth-led initiative uses satellite data and a mobile app to monitor deforestation in real-time.
+
+*   **Technology:** GIS, Mobile Apps, Cloud Computing.
+*   **Cooperation:** Youth in Tanzania collaborate with data scientists in Kenya and student groups in Europe.
+*   **Impact:** Local communities are alerted, and data is shared with policymakers to enforce environmental laws.
+
+::: {.notes}
+Let's make this concrete. Imagine a group of young Tanzanian environmentalists. They are concerned about illegal logging in a local forest reserve.
+
+Using freely available satellite imagery and basic coding skills, they build an app that detects changes in forest cover. They partner with tech students in Nairobi to refine the algorithm and with advocacy groups in Europe to raise international awareness.
+
+This is multilateral cooperation in action, driven by youth and enabled by technology. It's not a futuristic dream; it's happening right now.
+:::
+
+---
+
+## Innovation in Action: Youth Co:Lab
+
+<iframe src="https://www.youtube.com/embed/tj2n83c_p-0" title="Youth Co:Lab: Young innovators and entrepreneurs in Asia-Pacific" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen class="r-stretch"></iframe>
+
+::: {.notes}
+Here's a powerful example from our colleagues in the Asia-Pacific region. This is the Youth Co:Lab initiative, co-led by UNDP and Citi Foundation.
+
+Watch how it's empowering young people to lead social change through innovation and entrepreneurship.
+
+This isn't just about one region; it's a model for what's possible when we invest in youth-led solutions. It perfectly illustrates the intersection of technology, partnership, and youth leadership we're discussing today.
+:::
+
+--- -->
+
+## The 'Who': The Power of Partnerships
+
+> "If you want to go fast, go alone. If you want to go far, go together."
+>
+> — African Proverb
+
+<!-- ::: {.column-screen}
+
+![](maxresdefault.jpg){width="150%"}
+::: -->
+
+::: {.notes}
+Technology is a powerful tool, but it's most effective when combined with human connection and collaboration. This brings us to the power of partnerships.
+
+This proverb holds the key. Individual brilliance is fast, but collective action is what creates lasting, far-reaching change.
+:::
+
+
+#  {background-iframe="assets/sector_infoboxes.html"}
+
+
+::: {.notes}
+Think of it as building an ecosystem. Your youth-led initiative is at the center.
+
+You partner with government bodies to align with national priorities and scale your solution.
+
+You partner with tech companies to gain access to tools, mentorship, and funding.
+
+You partner with NGOs and universities to ground your work in community needs and rigorous research.
+
+No single group has all the answers. True innovation happens at the intersection of these different partners.
+:::
+
+---
+
+## The 'You': the Driving Force {background-color="#d7e3f4" .scrollable}
+
+You are not just the leaders of tomorrow; **you are the leaders of today.**
+
+. . .
+
+You are:
+
+*   **Digitally Native:** You understand the tech landscape intuitively.
+
+. . .
+
+*   **Innovative:** You are not bound by old ways of thinking.
+
+. . .
+
+*   **Passionate:** You have the energy and drive to tackle injustice.
+
+. . .
+
+*   **Connected:** You are the most globally-connected generation in history.
+
+::: {.notes}
+This brings us to the most important part of the equation: you.
+
+Why are youth so critical to this mission? Because you possess a unique combination of skills and perspectives.
+
+You grew up with the very technology we are discussing. You see possibilities where others see obstacles. You are driven by a powerful sense of purpose and are connected to a global network of peers who share that passion.
+
+Your voice, your skills, and your leadership are the most valuable resource we have for building a better world.
+:::
+
+---
+
+## The 'Now': A Call to Action
+
+::: {.columns}
+::: {.column width="40%"}
+
+1.  **Learn:** 
+
+    * Dedicate time to understand a global issue. 
+    * Follow organizations like the UN, AU, and others on social media.
+
+:::
+::: {.column width="60%"}
+
+
+![](kwala2.png){width="650"}
+:::
+:::
+
+
+## Spotlight: Kwala Commercial & Investment City {background-image="web_kwala.jpg" background-size="cover" background-opacity="0.3"}
+
+::: columns
+::: {.column width="33%"}
+{{< bi geo-alt-fill >}} **Strategic Logistics Hub**
+Designed to be the central logistics and industrial gateway for East and Central Africa.
+:::
+::: {.column width="33%"}
+{{< bi graph-up-arrow >}} **Investment Incentives**
+It offers attractive for foreign and local investment in manufacturing and trade.
+:::
+::: {.column width="34%"}
+{{< bi buildings-fill >}} **Integrated Modern City**
+A comprehensive city with industrial parks, warehousing, commercial centers, and residential areas.
+:::
+:::
+
+## The 'Now': A Call to Action...
+
+::: {.columns}
+::: {.column width="40%"}
+
+2.  **Connect:** 
+
+    * Use technology to find your peers, 
+    * Join a virtual forum, 
+    * participate in a hackathon, or connect with a UNDP Student Ambassador.
+
+:::
+::: {.column width="60%"}
+
+![](datika.png){width="650"}
+:::
+:::
+
+
+
+## The 'Now': A Call to Action...
+
+::: {.columns}
+::: {.column width="40%"}
+
+3.  **Act:** 
+
+    * Start small. 
+    * Build and Launch a local awareness website
+    * Develop data-driven solutions (Apps) 
+
+:::
+::: {.column width="60%"}
+
+![](web_app_LV_cage.png){width="650"}
+:::
+:::
+
+::: {.notes}
+So, what now? How do we turn this inspiration into action?
+
+First, commit to learning. True change starts with understanding.
+
+Second, connect. Don't wait for an invitation. Reach out, build your network, and find your allies. The person who can help you with your next great idea might be just a message away.
+
+Third, and most importantly, act. Don't be afraid to start small. The journey of a thousand miles begins with a single step. Your small project today could become a global movement tomorrow.
+:::
+
+
+# Thank You{background-image="women_.jpg" background-size="cover" background-opacity="0.3"}
+
+
+<!-- **Asanteni Sana.** -->
+
+<div style="position: relative; max-width: 1000px; margin: 2rem auto; padding: 2rem; font-family: Georgia, serif; font-size: 1.5rem; line-height: 1.6; color: #333; text-align: center;">
+  <span style="font-family: 'Times New Roman', serif; font-size: 14rem; color: #0055A4; position: absolute; top: 0; left: 10px; line-height: 1; opacity: 0.7;">“</span>
+  <p style="font-style: italic; font-family: Lora;font-size: 6.5rem; color: #0055A4; margin: 0; padding: 0 4rem;">
+  Learn, Connect, Act
+</p>
+  <span style="font-family: 'Times New Roman', serif; font-size: 15rem; color: #0055A4; position: absolute; bottom: -20px; right: 240px; line-height: 0; opacity: 0.7;">”</span>
+</div>
+
+![](UNDP-LOGO-01.png){width="250px"}
+
+
+
+::: {.notes}
+The future of multilateral cooperation is not something that will be built for you, but by you. With technology as your tool and partnership as your method, you have the power to shape a more just, sustainable, and peaceful world.
+
+Thank you for your time and your attention. I am inspired by your commitment and look forward to answering your questions.
+
+Asanteni sana.
+:::
+
+
+## A Quick Poll 
+
+::: {.columns}
+::: {.column width="60%"}
+**In ONE word, what does 'global partnership' mean to you?**
+
+![](menti.png){width="350"}
+:::
+
+::: {.column width="40%"}
+**Join the Poll!**
+
+1.  Go to **menti.com**
+2.  Use code **7397 5209**
+
+**Or scan the QR code:**
+![](mentimeter_qr_code.png){width="250"}
+:::
+:::
+
+::: {.notes}
+Now, I'd like to hear directly from all of you. Please take out your smartphones and either scan the QR code or go to menti.com and enter the code on the screen.
+
+The question is: "What is the BIGGEST barrier for youth in your community?" As your votes come in, we should see the results appear live on the left. This gives us a real-time snapshot of your collective perspective.
+
+(Pause for responses to come in and comment on them briefly). This is fantastic feedback. It seems many of you feel that [mention top 1-2 results, e.g., 'limited funding' and 'lack of opportunities'] are the most significant hurdles. This is precisely why platforms created by the UNDP and partnerships with the private sector are so crucial. Thank you for participating.
+:::
+
+<!-- --- -->
